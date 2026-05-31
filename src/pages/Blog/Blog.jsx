@@ -8,7 +8,6 @@ import Blog3Img from '../../utils/images/blog3-img.jpg';
 import Blog4Img from '../../utils/images/blog4-img.jpg';
 import Blog5Img from '../../utils/images/blog5-img.jpg';
 import Blog6Img from '../../utils/images/blog6-img.jpg';
-import Blog7Img from '../../utils/images/blog7-img.jpg';
 import Blog8Img from '../../utils/images/blog8-img.jpg';
 import Blog9Img from '../../utils/images/blog9-img.jpg';
 
